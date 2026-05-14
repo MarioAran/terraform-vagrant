@@ -38,12 +38,12 @@ variable "forwarded_ports" {
       host      = number
     }))
   default       = [ 
-    {guest = 8000, host = 8000},  # wordpress
+    {guest = 8000, host = 8000},
   ]
 }
 
 variable "ansible_playbook_path" {
   description = "playbook de ansible"
   type        = string
-  default     = "../ansible/playbook.yml"  # ✅ Ruta relativa simple
+  default     = "../ansible/playbook.yml"
 }
